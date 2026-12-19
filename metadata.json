@@ -1,0 +1,6 @@
+{
+  "name": "ბუნებრივი გადარჩევის ფორმები",
+  "description": "ინტერაქტიული სასწავლო მოდული ბიოლოგიის მოსწავლეებისა და აბიტურიენტებისთვის: მასტაბილიზებელი, მამოძრავებელი და დიზრუპტული გადარჩევა.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
